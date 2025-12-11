@@ -1,0 +1,74 @@
+{
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Junior Vue Developer",
+      "description": "Assist in building UI components using Vue 3 and TailwindCSS. Work with senior developers on feature updates and bug fixes.",
+      "jobType": "Full Time",
+      "salary": "$40,000 - $55,000 / year",
+      "address": "Dhaka, Bangladesh",
+      "company": {
+        "name": "NewTek Solutions",
+        "description": "NewTek Solutions is a leading technology company specializing in web development and digital solutions. We focus on delivering high-quality products and services with a collaborative and innovative work environment.",
+        "email": "contact@newteksolutions.com",
+        "phone": "555-555-5555"
+      }
+    },
+    {
+      "id": "2",
+      "title": "Mid-Level Vue Frontend Engineer",
+      "description": "Develop scalable frontend applications using Vue 3, Pinia, and Vue Router. Collaborate with backend engineers and UI/UX designers.",
+      "jobType": "Full Time",
+      "salary": "$60,000 - $80,000 / year",
+      "address": "Remote",
+      "company": {
+        "name": "CodeSphere Technologies",
+        "description": "CodeSphere Technologies builds cloud-native and high-performance applications for global clients. Our team values clean architecture and modern frontend ecosystems.",
+        "email": "hr@codesphere.dev",
+        "phone": "333-222-1111"
+      }
+    },
+    {
+      "id": "3",
+      "title": "Part-Time Vue UI Developer",
+      "description": "Create reusable components and improve UI performance for an existing Vue-based dashboard product.",
+      "jobType": "Part Time",
+      "salary": "$20 - $35 / hour",
+      "address": "Chattogram, Bangladesh",
+      "company": {
+        "name": "PixelWave Software",
+        "description": "PixelWave Software specializes in UI/UX-focused digital products. We are committed to crafting smooth, polished interfaces.",
+        "email": "team@pixelwave.io",
+        "phone": "777-888-9999"
+      }
+    },
+    {
+      "id": "4",
+      "title": "Senior Vue.js Developer",
+      "description": "Lead a frontend team and architect Vue 3 applications using Composition API, state management, and API integrations.",
+      "jobType": "Full Time",
+      "salary": "$90,000 - $120,000 / year",
+      "address": "Singapore",
+      "company": {
+        "name": "GlobalTech Innovations",
+        "description": "GlobalTech Innovations is an international software firm delivering enterprise-grade web and mobile solutions across multiple industries.",
+        "email": "careers@globaltech.com",
+        "phone": "999-444-3333"
+      }
+    },
+    {
+      "id": "5",
+      "title": "Vue Developer (Contract)",
+      "description": "Short-term project work involving component refactoring, performance tuning, and migrating to Vue 3.",
+      "jobType": "Part Time",
+      "salary": "$30 - $45 / hour",
+      "address": "Remote",
+      "company": {
+        "name": "BrightLabs Digital",
+        "description": "BrightLabs Digital works on rapid development cycles for startups and agencies around the world.",
+        "email": "hello@brightlabs.dev",
+        "phone": "222-111-0000"
+      }
+    }
+  ]
+}

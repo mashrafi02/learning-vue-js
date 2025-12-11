@@ -1,0 +1,42 @@
+[
+  {
+    "id":1,
+    "title": "Junior Vue Developer",
+    "description": "Assist in building UI components using Vue 3 and TailwindCSS. Work with senior developers on feature updates and bug fixes.",
+    "jobType": "Full Time",
+    "salary": "$40,000 - $55,000 / year",
+    "address": "Dhaka, Bangladesh"
+  },
+  {
+    "id":2,
+    "title": "Mid-Level Vue Frontend Engineer",
+    "description": "Develop scalable frontend applications using Vue 3, Pinia, and Vue Router. Collaborate with backend engineers and UI/UX designers.",
+    "jobType": "Full Time",
+    "salary": "$60,000 - $80,000 / year",
+    "address": "Remote"
+  },
+  {
+    "id":3,
+    "title": "Part-Time Vue UI Developer",
+    "description": "Create reusable components and improve UI performance for an existing Vue-based dashboard product.",
+    "jobType": "Part Time",
+    "salary": "$20 - $35 / hour",
+    "address": "Chattogram, Bangladesh"
+  },
+  {
+    "id":4,
+    "title": "Senior Vue.js Developer",
+    "description": "Lead a frontend team and architect Vue 3 applications using Composition API, state management, and API integrations.",
+    "jobType": "Full Time",
+    "salary": "$90,000 - $120,000 / year",
+    "address": "Singapore"
+  },
+  {
+    "id":5,
+    "title": "Vue Developer (Contract)",
+    "description": "Short-term project work involving component refactoring, performance tuning, and migrating to Vue 3.",
+    "jobType": "Part Time",
+    "salary": "$30 - $45 / hour",
+    "address": "Remote"
+  }
+]
